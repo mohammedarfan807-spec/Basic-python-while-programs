@@ -1,0 +1,67 @@
+# (1) Print numbers from 1 to 10
+# i = 1
+# while i <= 10:
+#     print(i)
+#     i += 1
+# (2) Sum of first n natural numbers
+# n = int(input("Enter n: "))
+# total = 0
+# i = 1
+# while i <= n:
+#     total += i
+#     i += 1
+# print("Sum",total)
+# (3) Print even numbers from 1 to n
+# n = int(input("Enter n: "))
+# i = 2
+# while i <= n:
+#     print(i)
+#     i += 2
+# (4) Print multiplication table of a number
+# num = int(input("Enter a number: "))
+# i = 1
+# while i <= 10:
+#     print(num,"*",i,"=",num*i)
+#     i += 1
+# (5) Print reverse counting from n to 1
+# n = int(input("Enter n: "))
+# while n >= 1:
+#     print(n)
+#     n -= 1
+# (6) Infinite Loop Example
+# while True:
+    # print("This will run forever!")
+# (7) Guess the secret number
+# secret = 5
+# guess = 0
+# while guess != secret:
+#     guess = int(input("Guess a number: "))
+# print("You guessed it right!")
+# (8) Check if a number is palindrome or not
+# n = int(input("Enter a number: "))
+# original = n
+# rev = 0
+# while n > 0:
+#     digit = n % 10
+#     rev = rev * 10 + digit
+#     n //= 10
+# if original == rev:
+#     print("Palindrome")
+# else:
+#     print("Not Palindrome")
+# (9) Factorial of a number
+# n = int(input("Enter n: "))
+# fact = 1
+# i = 1
+# while i <= n:
+#     fact *= i
+#     i += 1
+# print("Factorial",fact)
+# (10) Sum of digits of a number
+# n = int(input("Enter n: "))
+# sum_digits = 0
+# while n > 0:
+#     digit = n % 10
+#     sum_digits += digit
+#     n //= 10
+# print("Sum of digits",sum_digits)
